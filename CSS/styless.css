@@ -1,0 +1,46 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+    color: #333;
+    padding: 20px;
+    
+}
+
+h1, h2{
+
+    color: #0077cc;
+}
+
+.controls{
+
+    margin: 10px 0;
+
+}
+
+input, button{
+
+    padding: 8px;
+    margin: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button{
+
+    background: #0077cc;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #005fa3;
+
+}
+
+pre{
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 10px;
+    min-height: 40px;
+    border-radius: 6px;
+}

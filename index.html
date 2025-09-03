@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listas enlazadas</title>
+    <link rel="stylesheet" href="./CSS/styless.css">
+</head>
+<body>
+    <main>
+        <h1>Listas enlazadas </h1>
+        <div class="controls">
+            <input type="number" id="inputValor" placeholder="Ingrese un numero positivo">
+            <button onclick="insertarNodo()">Insertar Nodo</button>
+            <button onclick="generarLista()">Generar Aleatoria</button>
+        </div>
+        <div class="controls">
+            <input type="number" id="filtraValor" placeholder="Valor minimo">
+            <button onclick="MostrarMayores()">Mostrar Mayores</button>
+        </div>
+
+        <h2>Lista completa</h2>
+        <pre id="ListaCompleta"></pre>
+
+        <h2>Nodo mayores</h2>
+        <pre id="ListaMayores"></pre>
+    </main>
+    
+    <script src="./JS/enlazadas.js"></script>
+    
+</body>
+</html>
